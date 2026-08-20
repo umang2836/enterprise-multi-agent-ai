@@ -1,0 +1,1 @@
+Place organization-specific .txt policies here. The system automatically indexes them with TF-IDF. Never commit confidential company/customer data to a public repository.

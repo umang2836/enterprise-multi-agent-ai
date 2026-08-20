@@ -1,0 +1,1 @@
+Sensitive documents require minimum necessary access. Potential privacy incidents should be escalated for human review. High-risk automated decisions require human approval. Audit records should include request ID, route and decision status.

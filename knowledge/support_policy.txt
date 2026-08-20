@@ -1,0 +1,1 @@
+Customer tickets should be categorized by issue and severity. Increase priority for financial impact, service outage, security concern or repeated unresolved contact. Refund requests must be verified against the order.

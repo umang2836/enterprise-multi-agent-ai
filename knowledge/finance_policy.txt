@@ -1,0 +1,1 @@
+Invoices above INR 100,000 require finance manager approval. Vendor bank-detail changes require secondary verification. Refunds above INR 25,000 require supervisor approval. Verify invoice number, vendor, amount, tax and date.
